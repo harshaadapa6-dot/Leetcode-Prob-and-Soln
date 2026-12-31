@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
@@ -31,4 +32,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
+## Hash Table
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Binary Indexed Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Segment Tree
+|  |
+| ------- |
+| [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 <!---LeetCode Topics End-->

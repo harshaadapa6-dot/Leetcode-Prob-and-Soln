@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -39,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
@@ -57,4 +59,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1844-replace-all-digits-with-characters](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1844-replace-all-digits-with-characters) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->

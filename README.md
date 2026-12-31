@@ -53,4 +53,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+## String
+|  |
+| ------- |
+| [1844-replace-all-digits-with-characters](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1844-replace-all-digits-with-characters) |
 <!---LeetCode Topics End-->

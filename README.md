@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Binary Indexed Tree
 |  |

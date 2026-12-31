@@ -9,4 +9,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+## Database
+|  |
+| ------- |
+| [1683-invalid-tweets](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1683-invalid-tweets) |
 <!---LeetCode Topics End-->

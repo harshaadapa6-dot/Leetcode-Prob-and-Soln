@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2997-minimum-number-of-operations-to-make-array-xor-equal-to-k](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2997-minimum-number-of-operations-to-make-array-xor-equal-to-k) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -17,4 +18,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1148-article-views-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1148-article-views-i) |
 | [1683-invalid-tweets](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1683-invalid-tweets) |
 | [1757-recyclable-and-low-fat-products](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1757-recyclable-and-low-fat-products) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->

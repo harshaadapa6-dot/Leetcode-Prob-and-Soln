@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
@@ -40,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -72,4 +74,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/0278-first-bad-version) |
+## Greedy
+|  |
+| ------- |
+| [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 <!---LeetCode Topics End-->

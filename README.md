@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/0189-rotate-array) |
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1380-lucky-numbers-in-a-matrix) |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/0189-rotate-array) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 ## String
 |  |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0189-rotate-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/0189-rotate-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1346-check-if-n-and-its-double-exist) |
 ## String Matching
 |  |

@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1282-group-the-people-given-the-group-size-they-belong-to](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1282-group-the-people-given-the-group-size-they-belong-to) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1380-lucky-numbers-in-a-matrix](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1380-lucky-numbers-in-a-matrix) |
+| [1408-string-matching-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1408-string-matching-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2545-sort-the-students-by-their-kth-score](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2545-sort-the-students-by-their-kth-score) |
 | [2610-convert-an-array-into-a-2d-array-with-conditions](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2610-convert-an-array-into-a-2d-array-with-conditions) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [1408-string-matching-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1408-string-matching-in-an-array) |
 | [1844-replace-all-digits-with-characters](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1844-replace-all-digits-with-characters) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
@@ -86,4 +88,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1346-check-if-n-and-its-double-exist](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1346-check-if-n-and-its-double-exist) |
+## String Matching
+|  |
+| ------- |
+| [1408-string-matching-in-an-array](https://github.com/harshaadapa6-dot/Leetcode-Prob-and-Soln/tree/master/1408-string-matching-in-an-array) |
 <!---LeetCode Topics End-->
